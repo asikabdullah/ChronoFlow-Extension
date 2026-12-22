@@ -1,0 +1,46 @@
+{
+  "manifest_version": 3,
+  "name": "ChronoFlow — Clock, Timer & Pomodoro",
+  "version": "1.0.0",
+  "description": "Aesthetic Stopwatch, World Clock, Timer, and Pomodoro companion with customizable backgrounds in Popup, Sidebar, or Full Page.",
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "chronoflow@local.extension",
+      "strict_min_version": "109.0"
+    }
+  },
+  "icons": {
+    "48": "icons/icon.svg",
+    "96": "icons/icon.svg"
+  },
+  "permissions": [
+    "storage",
+    "alarms",
+    "notifications"
+  ],
+  "host_permissions": [
+    "https://api.unsplash.com/*"
+  ],
+  "action": {
+    "default_popup": "index.html?mode=popup",
+    "default_title": "ChronoFlow",
+    "default_icon": {
+      "48": "icons/icon.svg",
+      "96": "icons/icon.svg"
+    }
+  },
+  "sidebar_action": {
+    "default_title": "ChronoFlow",
+    "default_panel": "index.html?mode=sidebar",
+    "default_icon": "icons/icon.svg"
+  },
+  "options_ui": {
+    "page": "index.html?mode=full",
+    "open_in_tab": true
+  },
+  "background": {
+    "scripts": [
+      "background.js"
+    ]
+  }
+}

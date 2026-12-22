@@ -1,0 +1,37 @@
+﻿{
+    "manifest_version":  3,
+    "name":  "ChronoFlow â€” Clock, Timer \u0026 Pomodoro",
+    "version":  "1.0.0",
+    "description":  "Aesthetic Stopwatch, World Clock, Timer, and Pomodoro companion with customizable backgrounds in Popup, Side Panel, or Full Page.",
+    "icons":  {
+                  "48":  "icons/icon-48.png",
+                  "128":  "icons/icon-128.png"
+              },
+    "permissions":  [
+                        "storage",
+                        "alarms",
+                        "notifications",
+                        "sidePanel"
+                    ],
+    "action":  {
+                   "default_popup":  "index.html?mode=popup",
+                   "default_title":  "ChronoFlow",
+                   "default_icon":  {
+                                        "48":  "icons/icon-48.png",
+                                        "128":  "icons/icon-128.png"
+                                    }
+               },
+    "side_panel":  {
+                       "default_path":  "index.html?mode=sidebar"
+                   },
+    "options_ui":  {
+                       "page":  "index.html?mode=full",
+                       "open_in_tab":  true
+                   },
+    "background":  {
+                       "service_worker":  "background.js"
+                   },
+    "host_permissions":  [
+                             "https://api.unsplash.com/*"
+                         ]
+}
